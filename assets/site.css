@@ -233,3 +233,11 @@ dialog.lightbox .close { position: absolute; top: -44px; right: 0; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Headline numbers inside featured projects */
+.stats { list-style: none; padding: 0; margin: 0 0 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
+.stats li { border: 1px solid var(--border); border-radius: 10px; background: var(--surface-2); padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; }
+.stats .num { font-family: var(--mono); font-size: 17px; color: var(--accent); white-space: nowrap; }
+.stats .lbl { font-size: 12.5px; line-height: 1.35; color: var(--text-3); }
+.status.live { color: var(--accent); background: var(--accent-soft); border-color: rgba(45, 212, 191, 0.4); }
+.stats.four { grid-template-columns: repeat(2, minmax(0, 1fr)); }

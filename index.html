@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Devansh Sharma | Computer Vision &amp; ML Engineer</title>
-  <meta name="description" content="Devansh Sharma: computer vision and ML engineer, M.Sc. Computer Vision at UCF CRCV (Dec 2026). Publications at NeurIPS 2026 and IEEE ITSC 2024; first-author paper under review at ICLR 2027." />
+  <title>Devansh Sharma | AI/ML Engineer</title>
+  <meta name="description" content="Devansh Sharma: AI/ML engineer. LLM agents and evaluation, automated data pipelines, and computer vision for autonomous driving. M.S. Artificial Intelligence, UCF (Dec 2026). NeurIPS 2026 and IEEE ITSC 2024; first-author paper under review at ICLR 2027." />
   <meta name="theme-color" content="#0b0d10" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://devvansh1997.github.io/" />
-  <meta property="og:title" content="Devansh Sharma | Computer Vision &amp; ML Engineer" />
-  <meta property="og:description" content="Perception, multimodal models, and ML systems. NeurIPS 2026 · IEEE ITSC 2024 · ICLR 2027 (under review)." />
+  <meta property="og:title" content="Devansh Sharma | AI/ML Engineer" />
+  <meta property="og:description" content="LLM agents &amp; evaluation · automated data pipelines · computer vision for autonomous driving. M.S. AI @ UCF. NeurIPS 2026 · IEEE ITSC 2024 · ICLR 2027 (under review)." />
   <meta property="og:image" content="https://devvansh1997.github.io/images/og.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
-  <link rel="stylesheet" href="assets/site.css?v=2026102001" />
+  <link rel="stylesheet" href="assets/site.css?v=2026121601" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -27,6 +27,7 @@
       <a class="brand" href="#top">Devansh Sharma</a>
       <nav class="nav-links" aria-label="Sections">
         <a href="#lookout">Lookout</a>
+        <a href="#job-hunt">Job-hunt engine</a>
         <a href="#publications">Publications</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
@@ -39,10 +40,10 @@
     <section class="hero" id="top">
       <div class="container">
         <div>
-          <p class="eyebrow">Computer vision &middot; ML engineering</p>
+          <p class="eyebrow">AI/ML Engineer &middot; LLM agents &amp; evaluation &middot; Automated data pipelines &middot; Computer vision for autonomous driving</p>
           <h1>Devansh Sharma</h1>
-          <p class="lead">I build and stress-test perception models, from multi-sensor driving stacks to finding where vision-language models fail.</p>
-          <p class="sub">M.Sc. Computer Vision at UCF's Center for Research in Computer Vision, graduating December 2026. Open to full-time computer vision and ML engineering roles from January 2027.</p>
+          <p class="lead">I build LLM-powered systems and the evaluations that show whether they actually work, and camera + LiDAR perception for autonomous driving.</p>
+          <p class="sub">Just graduated with an M.S. in Artificial Intelligence from the University of Central Florida (December 2026), where I did research at the Center for Research in Computer Vision. Open to full-time AI and ML engineering roles from January 2027.</p>
           <ul class="badges">
             <li><a class="badge" href="#pub-mario">NeurIPS 2026</a></li>
             <li><a class="badge" href="#pub-itsc">IEEE ITSC 2024 &middot; first author</a></li>
@@ -57,15 +58,15 @@
           </div>
         </div>
         <div class="portrait">
-          <img src="images/headshot.jpg" alt="Portrait of Devansh Sharma" width="640" height="800" />
+          <img src="images/headshot.jpg?v=2026121601" alt="Portrait of Devansh Sharma" width="800" height="1000" />
         </div>
       </div>
     </section>
 
     <div class="now">
       <div class="container">
-        <span><span class="pulse" aria-hidden="true"></span><strong>Now:</strong> building Lookout, a real-time AV perception stack</span>
-        <span>Graduating Dec 2026</span>
+        <span><span class="pulse" aria-hidden="true"></span><strong>Now:</strong> Lookout phase 2, moving the perception stack onto ROS&nbsp;2</span>
+        <span><strong>New:</strong> M.S. Artificial Intelligence, UCF &middot; graduated Dec 2026</span>
         <span>Orlando, FL &middot; open to relocation and remote</span>
       </div>
     </div>
@@ -78,22 +79,29 @@
         </div>
         <article class="featured">
           <div class="text">
-            <span class="status">In progress</span>
-            <h3>Lookout: a real-time perception stack for autonomous driving</h3>
-            <p>A camera + LiDAR + radar perception stack built on ROS2 and replayed from real nuScenes drives: 3D object detection (PointPillars), 2D detection across six cameras, sensor fusion, and multi-object tracking, targeting real-time on a single consumer GPU.</p>
+            <span class="status">Phase 1 complete &middot; phase 2 in progress</span>
+            <h3>Lookout: a camera + LiDAR perception stack for autonomous driving</h3>
+            <p>Detection, sensor fusion, and multi-object tracking on nuScenes, built from the calibration math up and scored with the official nuScenes evaluation on the full validation split (150 scenes, 6,019 keyframes).</p>
+            <ul class="stats four">
+              <li><span class="num">44.7</span><span class="lbl">LiDAR mAP, matches the published val score</span></li>
+              <li><span class="num">72.2 &rarr; 77.4</span><span class="lbl">pedestrian AP with camera fusion</span></li>
+              <li><span class="num">23% &rarr; 35%</span><span class="lbl">child-pedestrian recall with camera fusion</span></li>
+              <li><span class="num">45.1</span><span class="lbl">AMOTA, Kalman-filter tracker</span></li>
+            </ul>
             <ul class="checklist">
-              <li class="done"><strong>Built:</strong> the nuScenes-to-ROS2 replay pipeline (6 cameras, LiDAR, 5 radars, full sensor calibration via TF)</li>
-              <li class="done"><strong>Built:</strong> the calibration and coordinate-transform layer for multi-sensor fusion</li>
-              <li class="next"><strong>Next:</strong> fusion and tracking, TensorRT deployment, and a live latency dashboard</li>
+              <li class="done"><strong>Built:</strong> my own multi-sweep LiDAR pipeline with ego-motion compensation and time-correct camera projection; it reproduces the pretrained PointPillars model's published accuracy (mAP 44.7, NDS 58.3), which validates the whole frame chain.</li>
+              <li class="done"><strong>Built:</strong> six-camera 2D detection and late fusion. Fusion lifted vulnerable road users (bicycle AP 6.3 &rarr; 16.9) at a 0.8-point overall mAP cost, which I traced to score calibration.</li>
+              <li class="done"><strong>Built:</strong> a constant-velocity Kalman-filter tracker with greedy and Hungarian association, evaluated on night, rain, distance, and vulnerable-road-user slices; outputs replayed and reviewed in Foxglove.</li>
+              <li class="next"><strong>Next:</strong> ROS&nbsp;2 nodes for the full stack (custom messages and Foxglove visualization done), TensorRT engines, and a measured real-time latency budget.</li>
             </ul>
             <ul class="chips">
-              <li class="chip">ROS2</li><li class="chip">nuScenes</li><li class="chip">PyTorch</li><li class="chip">PointPillars</li><li class="chip">YOLO</li>
+              <li class="chip">nuScenes</li><li class="chip">PointPillars</li><li class="chip">YOLO</li><li class="chip">Kalman filter</li><li class="chip">ROS2</li><li class="chip">Foxglove</li>
             </ul>
           </div>
           <div class="diagram">
             <svg viewBox="0 0 540 270" role="img" aria-labelledby="lk-title lk-desc">
               <title id="lk-title">Lookout architecture</title>
-              <desc id="lk-desc">Cameras, LiDAR, and radar are replayed from nuScenes (built). Cameras feed 2D detection and LiDAR feeds 3D detection; both, plus radar, feed sensor fusion, then tracking and forecasting (in progress).</desc>
+              <desc id="lk-desc">Six cameras feed 2D detection and LiDAR feeds 3D detection; both feed late fusion, then tracking (all built in phase 1). Radar input and motion forecasting are planned.</desc>
               <defs>
                 <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5560" /></marker>
               </defs>
@@ -101,19 +109,74 @@
               <path class="d-edge" d="M120 135 H158" marker-end="url(#arw)" />
               <path class="d-edge" d="M284 45 H302 V118 H320" marker-end="url(#arw)" />
               <path class="d-edge" d="M284 135 H318" marker-end="url(#arw)" />
-              <path class="d-edge" d="M120 225 H364 V178" marker-end="url(#arw)" />
+              <path class="d-edge" d="M120 225 H364 V178" marker-end="url(#arw)" stroke-dasharray="4 4" />
               <path class="d-edge" d="M408 128 H422 V68 H438" marker-end="url(#arw)" />
-              <path class="d-edge" d="M408 150 H422 V202 H438" marker-end="url(#arw)" />
-              <g><rect class="d-box d-built" x="8" y="22" width="112" height="46" rx="8" /><text class="d-t" x="64" y="42" text-anchor="middle">6 cameras</text><text class="d-s" x="64" y="58" text-anchor="middle">replay</text></g>
-              <g><rect class="d-box d-built" x="8" y="112" width="112" height="46" rx="8" /><text class="d-t" x="64" y="132" text-anchor="middle">LiDAR</text><text class="d-s" x="64" y="148" text-anchor="middle">replay</text></g>
-              <g><rect class="d-box d-built" x="8" y="202" width="112" height="46" rx="8" /><text class="d-t" x="64" y="222" text-anchor="middle">5 radars</text><text class="d-s" x="64" y="238" text-anchor="middle">replay</text></g>
-              <g><rect class="d-box d-wip" x="160" y="22" width="124" height="46" rx="8" /><text class="d-t" x="222" y="42" text-anchor="middle">2D detection</text><text class="d-s" x="222" y="58" text-anchor="middle">YOLO</text></g>
-              <g><rect class="d-box d-wip" x="160" y="112" width="124" height="46" rx="8" /><text class="d-t" x="222" y="132" text-anchor="middle">3D detection</text><text class="d-s" x="222" y="148" text-anchor="middle">PointPillars</text></g>
-              <g><rect class="d-box d-wip" x="322" y="94" width="86" height="82" rx="8" /><text class="d-t" x="365" y="132" text-anchor="middle">Fusion</text><text class="d-s" x="365" y="148" text-anchor="middle">+ radar</text></g>
-              <g><rect class="d-box d-wip" x="440" y="45" width="92" height="46" rx="8" /><text class="d-t" x="486" y="72" text-anchor="middle">Tracking</text></g>
-              <g><rect class="d-box d-wip" x="440" y="179" width="92" height="46" rx="8" /><text class="d-t" x="486" y="206" text-anchor="middle">Forecasting</text></g>
+              <path class="d-edge" d="M408 150 H422 V202 H438" marker-end="url(#arw)" stroke-dasharray="4 4" />
+              <g><rect class="d-box d-built" x="8" y="22" width="112" height="46" rx="8" /><text class="d-t" x="64" y="42" text-anchor="middle">6 cameras</text><text class="d-s" x="64" y="58" text-anchor="middle">nuScenes</text></g>
+              <g><rect class="d-box d-built" x="8" y="112" width="112" height="46" rx="8" /><text class="d-t" x="64" y="132" text-anchor="middle">LiDAR</text><text class="d-s" x="64" y="148" text-anchor="middle">10 sweeps</text></g>
+              <g><rect class="d-box d-wip" x="8" y="202" width="112" height="46" rx="8" /><text class="d-t" x="64" y="222" text-anchor="middle">5 radars</text><text class="d-s" x="64" y="238" text-anchor="middle">planned</text></g>
+              <g><rect class="d-box d-built" x="160" y="22" width="124" height="46" rx="8" /><text class="d-t" x="222" y="42" text-anchor="middle">2D detection</text><text class="d-s" x="222" y="58" text-anchor="middle">YOLO</text></g>
+              <g><rect class="d-box d-built" x="160" y="112" width="124" height="46" rx="8" /><text class="d-t" x="222" y="132" text-anchor="middle">3D detection</text><text class="d-s" x="222" y="148" text-anchor="middle">PointPillars</text></g>
+              <g><rect class="d-box d-built" x="322" y="94" width="86" height="82" rx="8" /><text class="d-t" x="365" y="132" text-anchor="middle">Fusion</text><text class="d-s" x="365" y="148" text-anchor="middle">late</text></g>
+              <g><rect class="d-box d-built" x="440" y="45" width="92" height="46" rx="8" /><text class="d-t" x="486" y="66" text-anchor="middle">Tracking</text><text class="d-s" x="486" y="82" text-anchor="middle">Kalman</text></g>
+              <g><rect class="d-box d-wip" x="440" y="179" width="92" height="46" rx="8" /><text class="d-t" x="486" y="200" text-anchor="middle">Forecasting</text><text class="d-s" x="486" y="216" text-anchor="middle">phase 3</text></g>
             </svg>
-            <div class="legend"><span class="built">built</span><span class="wip">in progress</span></div>
+            <div class="legend"><span class="built">built (phase 1)</span><span class="wip">planned</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="job-hunt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Job-hunt engine</h2>
+          <p>How I'm running my own job search: as an automated pipeline.</p>
+        </div>
+        <article class="featured">
+          <div class="text">
+            <span class="status live">Running every 2 hours</span>
+            <h3>Automated job discovery, AI review, and application tailoring</h3>
+            <p>Instead of refreshing job boards, I built a system, with Claude Code, that finds new roles as soon as they're posted, decides which ones are worth my time, and drafts a tailored resume and cover letter for each one, while a validation layer keeps every generated claim tied to something I've actually done.</p>
+            <ul class="stats">
+              <li><span class="num">236</span><span class="lbl">companies watched across 4 ATS APIs</span></li>
+              <li><span class="num">50,000+</span><span class="lbl">postings normalized and deduplicated</span></li>
+              <li><span class="num">2 h</span><span class="lbl">polling cycle on GitHub Actions</span></li>
+            </ul>
+            <ul class="checklist">
+              <li class="done"><strong>Discover:</strong> a Python ETL pipeline pulls postings from Greenhouse, Lever, Ashby, and Workday plus the SimplifyJobs new-grad and internship feeds, applies regex filters (title, seniority, location, experience), scores them, and syncs new rows to a Notion tracker.</li>
+              <li class="done"><strong>Review:</strong> a daily scheduled Claude agent reads each new posting against my resume content bank, measures keyword coverage, and sorts it into Apply, Maybe, or Skip with a two-line reason and the best resume variant.</li>
+              <li class="done"><strong>Tailor:</strong> for top roles, an agent selects and orders bullets from a single fact bank into a LaTeX resume and cover letter, then a build step runs a truth check (no number, tool, or skill that isn't in the bank), a one-page check, and an ATS text-extraction check before I review it.</li>
+              <li class="done"><strong>Reach out:</strong> drafts (never sends) outreach emails to people at the company, for me to edit and send myself.</li>
+            </ul>
+            <ul class="chips">
+              <li class="chip">Python</li><li class="chip">GitHub Actions</li><li class="chip">Claude Code</li><li class="chip">LLM agents</li><li class="chip">Notion API</li><li class="chip">LaTeX</li><li class="chip">pytest</li>
+            </ul>
+          </div>
+          <div class="diagram">
+            <svg viewBox="0 0 540 300" role="img" aria-labelledby="jh-title jh-desc">
+              <title id="jh-title">Job-hunt engine pipeline</title>
+              <desc id="jh-desc">ATS APIs and SimplifyJobs feeds go into the watcher (filter, dedupe, score), which writes to a Notion tracker. A daily AI review sorts postings into apply, maybe, or skip. Apply picks go to the tailoring pipeline, which passes a truth check before human review.</desc>
+              <defs>
+                <marker id="arw2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5560" /></marker>
+              </defs>
+              <path class="d-edge" d="M120 45 H158" marker-end="url(#arw2)" />
+              <path class="d-edge" d="M120 125 H140 V60 H158" marker-end="url(#arw2)" />
+              <path class="d-edge" d="M284 45 H318" marker-end="url(#arw2)" />
+              <path class="d-edge" d="M444 68 V108" marker-end="url(#arw2)" />
+              <path class="d-edge" d="M380 133 H286" marker-end="url(#arw2)" />
+              <path class="d-edge" d="M222 156 V198" marker-end="url(#arw2)" />
+              <path class="d-edge" d="M284 222 H318" marker-end="url(#arw2)" />
+              <g><rect class="d-box d-built" x="8" y="22" width="112" height="46" rx="8" /><text class="d-t" x="64" y="42" text-anchor="middle">ATS APIs</text><text class="d-s" x="64" y="58" text-anchor="middle">236 companies</text></g>
+              <g><rect class="d-box d-built" x="8" y="102" width="112" height="46" rx="8" /><text class="d-t" x="64" y="122" text-anchor="middle">SimplifyJobs</text><text class="d-s" x="64" y="138" text-anchor="middle">new-grad lists</text></g>
+              <g><rect class="d-box d-built" x="160" y="22" width="124" height="46" rx="8" /><text class="d-t" x="222" y="42" text-anchor="middle">Watcher</text><text class="d-s" x="222" y="58" text-anchor="middle">filter + score</text></g>
+              <g><rect class="d-box d-built" x="320" y="22" width="212" height="46" rx="8" /><text class="d-t" x="426" y="42" text-anchor="middle">Notion tracker</text><text class="d-s" x="426" y="58" text-anchor="middle">every 2 h</text></g>
+              <g><rect class="d-box d-built" x="382" y="110" width="150" height="46" rx="8" /><text class="d-t" x="457" y="130" text-anchor="middle">AI review</text><text class="d-s" x="457" y="146" text-anchor="middle">apply / maybe / skip</text></g>
+              <g><rect class="d-box d-built" x="160" y="110" width="124" height="46" rx="8" /><text class="d-t" x="222" y="130" text-anchor="middle">Tailoring agent</text><text class="d-s" x="222" y="146" text-anchor="middle">fact bank &rarr; LaTeX</text></g>
+              <g><rect class="d-box d-built" x="160" y="200" width="124" height="46" rx="8" /><text class="d-t" x="222" y="220" text-anchor="middle">Truth check</text><text class="d-s" x="222" y="236" text-anchor="middle">+ ATS, 1-page</text></g>
+              <g><rect class="d-box d-wip" x="320" y="200" width="124" height="46" rx="8" /><text class="d-t" x="382" y="220" text-anchor="middle">Me</text><text class="d-s" x="382" y="236" text-anchor="middle">review &amp; submit</text></g>
+            </svg>
+            <div class="legend"><span class="built">automated</span><span class="wip">human in the loop</span></div>
           </div>
         </article>
       </div>
@@ -278,7 +341,7 @@
         </div>
         <ol class="timeline">
           <li>
-            <div class="role-head"><h3>Graduate Researcher</h3><span class="when">Jan 2025 &ndash; Present</span></div>
+            <div class="role-head"><h3>Graduate Researcher</h3><span class="when">Jan 2025 &ndash; Dec 2026</span></div>
             <p class="org">Center for Research in Computer Vision (CRCV), University of Central Florida</p>
             <ul>
               <li>Research assistant to Dr. Shahana Ibrahim on LLM interpretability and hallucination detection (<strong>LOTUS</strong>, first author, under review at ICLR 2027): built the response-generation, activation-extraction, and evaluation pipeline, with all baselines under one shared harness.</li>
@@ -325,7 +388,7 @@
         <div class="panel">
           <h2>Education</h2>
           <ul class="edu">
-            <li><div><div class="deg">M.Sc. Computer Vision</div><div class="school">University of Central Florida</div></div><div class="meta">2025 &ndash; Dec 2026<br />GPA 3.92</div></li>
+            <li><div><div class="deg">M.S. Artificial Intelligence</div><div class="school">University of Central Florida</div></div><div class="meta">Graduated Dec 2026<br />GPA 3.92</div></li>
             <li><div><div class="deg">M.Sc. Computer Science</div><div class="school">Bowling Green State University</div></div><div class="meta">2021 &ndash; 2022<br />GPA 3.75</div></li>
             <li><div><div class="deg">B.Eng. Computer Science</div><div class="school">Manav Rachna International University</div></div><div class="meta">2015 &ndash; 2019<br />GPA 3.20</div></li>
           </ul>
@@ -335,9 +398,10 @@
           <dl class="skills">
             <dt>Core</dt><dd>Python, C++, SQL, PyTorch, TensorFlow, Hugging Face, Git, Linux</dd>
             <dt>Vision</dt><dd>Object detection, segmentation, pose estimation, activity recognition; OpenCV, YOLO, SAM2, Grounding DINO, HRNet, ViTs, MONAI, CLIP/SigLIP</dd>
-            <dt>Robotics / AV</dt><dd>ROS2, nuScenes, PointPillars</dd>
-            <dt>Multimodal</dt><dd>Vision-language models (Qwen2.5-VL, InternVL3, LLaVA), LLMs, LoRA/PEFT, LangGraph</dd>
-            <dt>MLOps</dt><dd>Docker, FastAPI, MLflow, W&amp;B, GitHub Actions, pytest, SLURM, AWS (certified)</dd>
+            <dt>Robotics / AV</dt><dd>ROS2, nuScenes, PointPillars, sensor fusion, Kalman filtering, multi-object tracking, Foxglove</dd>
+            <dt>LLM systems</dt><dd>LLM agents, LangGraph, Claude API, tool calling, LLM evaluation, Claude Code</dd>
+            <dt>Multimodal</dt><dd>Vision-language models (Qwen2.5-VL, InternVL3, LLaVA), LLMs, LoRA/PEFT</dd>
+            <dt>MLOps</dt><dd>Docker, FastAPI, MLflow, W&amp;B, GitHub Actions, pytest, ETL pipelines, SLURM, AWS (certified)</dd>
             <dt>ML and data</dt><dd>scikit-learn, XGBoost, pandas, statistics, A/B testing, Plotly, Tableau</dd>
           </dl>
         </div>
@@ -349,7 +413,7 @@
     <div class="container">
       <div>
         <h2>Let's talk</h2>
-        <p>Open to full-time computer vision and ML engineering roles from January 2027.</p>
+        <p>Just graduated and open to full-time AI/ML engineer, ML engineer, and computer vision roles from January 2027.</p>
       </div>
       <div class="actions">
         <a class="btn primary" href="mailto:de807845@ucf.edu"><i class="fas fa-envelope" aria-hidden="true"></i>de807845@ucf.edu</a>
