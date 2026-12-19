@@ -138,6 +138,7 @@ section.block { padding-top: 96px; }
 .zoom { all: unset; display: block; width: 100%; cursor: zoom-in; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: #ffffff; }
 .zoom:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .zoom img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; transition: transform 0.25s; }
+.zoom img.wide { height: auto; aspect-ratio: 16 / 9; }
 .zoom img.contain { object-fit: contain; padding: 6px; }
 .zoom:hover img { transform: scale(1.02); }
 .hint { font-family: var(--mono); font-size: 12px; color: var(--text-3); margin: 8px 0 0; }
@@ -205,7 +206,7 @@ footer .container { display: flex; flex-wrap: wrap; justify-content: space-betwe
 /* Lightbox */
 dialog.lightbox { border: 0; padding: 0; background: transparent; max-width: min(96vw, 1400px); overflow: visible; }
 dialog.lightbox::backdrop { background: rgba(5, 7, 9, 0.88); }
-dialog.lightbox img { max-height: 86vh; width: auto; border-radius: 10px; background: #ffffff; }
+dialog.lightbox img { margin: 0 auto; max-height: 86vh; width: auto; border-radius: 10px; background: #ffffff; }
 dialog.lightbox figcaption { color: var(--text-2); font-size: 14px; margin-top: 10px; text-align: center; }
 dialog.lightbox .close { position: absolute; top: -44px; right: 0; }
 
